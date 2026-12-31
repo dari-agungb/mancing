@@ -130,7 +130,7 @@ const P=(d,c)=>{g.fillStyle=c;g.fill(new Path2D(d))},c='#24606a';
 P('M-105 20C-100-22-65-40-34-39C-8-38 10-28 16-44C24-60 8-80 14-96C18-108 26-114 40-114C58-117 74-106 72-96C70-86 56-86 46-86C38-85 38-76 41-64C47-44 64-20 58 20Z',c);
 P('M26 16C38-14 37-38 32-62C29-77 34-85 46-86C38-85 38-76 41-64C49-34 45-8 40 16Z','#6fb0a4');
 ell(g,43,-102,5,5,'#fff');ell(g,44,-102,2.6,2.6,'#012');line(g,[55,-94,64,-93,69,-97],'#bfe',1.8);ell(g,27,-114,3,6,c,-.4);g.restore();
-if(Math.random()<dt*3)ring(x-R(0,100),y,12);if(ness.a>11||!$('ness').checked)ness={w:R(25,55),a:-1}}
+if(Math.random()<dt*3)ring(x-R(0,100),y,12);if(ness.a>11||!$('ness').checked)ness={w:R(15,35),a:-1}}
 /* lompatan ikan */
 if((jump-=dt)<0&&want){if(!this.J){this.J={x:R(150,1300),y:R(1530,1660),k:R(0,5)|0,a:0,life:0};splash(this.J.x,this.J.y)}}
 if(this.J){const j=this.J;j.a+=dt;const p=j.a/1.1;if(p>=1){splash(j.x+80,j.y);this.J=null;jump=R(7,18)}else drawFish(g,{k:j.k,x:j.x+80*p,y:j.y-Math.sin(p*3.14)*85,h:(p-.5)*1.8,life:1},1)}
